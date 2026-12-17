@@ -1,0 +1,24 @@
+* text=auto eol=lf
+
+*.c    text eol=lf
+*.cpp  text eol=lf
+*.h    text eol=lf
+*.hpp  text eol=lf
+*.ino  text eol=lf
+*.md   text eol=lf
+*.ini  text eol=lf
+*.json text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+*.txt  text eol=lf
+
+*.sh   text eol=lf
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+
+*.hex  text eol=lf
+*.bin  binary
+*.elf  binary
+*.pdf  binary
+*.png  binary
+*.jpg  binary
